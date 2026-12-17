@@ -14,10 +14,10 @@ MIDNIGHT WHITE BEAN SHAKSHUKA — 1 serving, 12 min, one pan
 Ingredients: 1 tbsp olive oil; 1 onion (100 g), diced; 2 garlic cloves, sliced; 1 tsp smoked paprika; 1/2 tsp cumin; 1/4 tsp chilli flakes; 400 g canned chopped tomatoes; 240 g canned white beans, drained; 1/2 tsp salt; 1/2 tsp sugar; 2 eggs; 2 slices bread (80 g).
 Method:
 1. Medium heat, 20 cm pan: cook onion in oil 3 min until soft. Add garlic and spices; stir 30 sec until fragrant.
-2. Add tomatoes, beans, salt, sugar. Simmer medium-low 5 min, stirring twice, until a spoon dragged through leaves a trail that slowly fills.
+2. Add tomatoes, beans, salt, sugar; mash 1 tbsp beans into the sauce. Simmer medium-low 5 min, stirring twice, until a spoon dragged through leaves a trail that slowly fills.
 3. Make 2 wells, crack in eggs, cover, low heat 3-4 min: whites opaque and set, yolks glossy, runny, wobbling.
 4. Toast bread 2 min while eggs cook. Break yolks into sauce; dip bread.
-Pro tip: Mash 1 tbsp beans into sauce before eggs — the starch thickens it so yolks sit on top, not sink and overcook.
+Pro tip: That mashed-bean starch is the thickener — yolks sit on top of the sauce instead of sinking and overcooking.
 """
 
 
